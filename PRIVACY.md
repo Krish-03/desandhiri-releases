@@ -21,12 +21,12 @@ between streaming services. It has no accounts, no servers of its own and no adv
 To convert a link, the app requests public pages and APIs of the services involved: Spotify, Apple
 Music / iTunes Search, Deezer, YouTube / YouTube Music, Tidal, Qobuz, Amazon Music, SoundCloud and
 the song.link (Odesli) API. These requests contain the song, album or playlist you are converting.
-Once a day the app asks GitHub (api.github.com) for the latest Desandhiri release to tell you about
-updates; that request contains no personal data. When you save playlists to YouTube Music, the app talks to YouTube Music on your behalf using your
+Once a day (on Wi-Fi) the app asks GitHub (api.github.com) for the latest Desandhiri release and,
+with automatic updates on, downloads it from GitHub; those requests contain no personal data. When you save playlists to YouTube Music, the app talks to YouTube Music on your behalf using your
 session. Each service's own privacy policy applies to those requests.
 
 ## Analytics and crash reports
-Builds published at https://github.com/Krish-03/Desandhiri do not include an analytics key, so no
+Builds published at https://github.com/Krish-03/desandhiri-releases do not include an analytics key, so no
 usage analytics are sent. There is no third-party crash reporting.
 
 ## Feedback
@@ -34,4 +34,4 @@ usage analytics are sent. There is no third-party crash reporting.
 press send in your e-mail app.
 
 ## Contact
-hkkrishtin348@gmail.com · https://github.com/Krish-03/Desandhiri/issues
+hkkrishtin348@gmail.com · https://github.com/Krish-03/desandhiri-releases
